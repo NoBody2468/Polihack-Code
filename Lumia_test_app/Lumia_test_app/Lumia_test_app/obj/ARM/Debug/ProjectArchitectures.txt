@@ -1,0 +1,1 @@
+C:\Users\Solustrius\source\repos\Lumia_test_app\Lumia_test_app\Lumia_test_app.csproj;arm

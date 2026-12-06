@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lumia_test_app", "Lumia_test_app\Lumia_test_app.csproj", "{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|ARM = Release|ARM
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM.ActiveCfg = Debug|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM.Build.0 = Debug|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM.Deploy.0 = Debug|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM64.Build.0 = Debug|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x64.ActiveCfg = Debug|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x64.Build.0 = Debug|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x64.Deploy.0 = Debug|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x86.ActiveCfg = Debug|x86
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x86.Build.0 = Debug|x86
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Debug|x86.Deploy.0 = Debug|x86
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM.ActiveCfg = Release|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM.Build.0 = Release|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM.Deploy.0 = Release|ARM
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM64.ActiveCfg = Release|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM64.Build.0 = Release|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|ARM64.Deploy.0 = Release|ARM64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x64.ActiveCfg = Release|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x64.Build.0 = Release|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x64.Deploy.0 = Release|x64
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x86.ActiveCfg = Release|x86
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x86.Build.0 = Release|x86
+		{CABD1B9E-6AC6-487E-A7AD-011F30DE9FEE}.Release|x86.Deploy.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {120E9341-236C-459D-861F-959F85B9C211}
+	EndGlobalSection
+EndGlobal
